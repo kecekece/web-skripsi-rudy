@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Deteksi Hate and No Hate Speech</title>
+    <link rel="stylesheet" href="/lib/dataTables.dataTables.min.css" />
+    <link rel="stylesheet" href="/dist/output.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="w-full flex flex-col items-center justify-center bg-[url('/img/bg1.png')] bg-cover bg-repeat p-[150px]">
+    <div class="w-full bg-white p-[100px] shadow-lg rounded-lg text-center">
+      <h1 class="font-bold text-[20px]">Deteksi Hate Speech</h1>
+      <p class="font-light">Mudah mendeteksi ujaran kebencian (hate speech) dari komentar di Twitter (X) secara otomatis</p>
+      <form class="w-full flex flex-col gap-[30px] px-[100px] py-[30px]" method="post">
+        <input type="text" id="url" name="url" class="w-full p-7 rounded-md border border-[rgba(0,0,0,.8)]" placeholder="https://x.com/page/status/19871691" required autofocus>
+        <button class="w-full cursor-pointer font-bold text-[18px] bg-sky-500 text-white py-4 rounded-md">MULAI DETEKSI</button>
+      </form>
+    </div>
+  </body>
+</html>
