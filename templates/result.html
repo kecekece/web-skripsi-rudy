@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Deteksi Hate and No Hate Speech</title>
+    <link rel="stylesheet" href="/lib/dataTables.dataTables.min.css" />
+    <link rel="stylesheet" href="/dist/output.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="w-full flex flex-col items-center justify-center bg-[url('/img/bg1.png')] bg-cover bg-repeat p-[150px]">
+    <div class="w-full bg-white p-5 shadow-lg rounded-lg text-center">
+      <h1 class="text-[20px] font-semibold">Deteksi Selesai! Hasil analisis siap.</h1>
+      <p class="font-light text-white bg-[#4fd69c] py-7 mt-[15px] rounded-sm">Proses deteksi hate speech ditampilkan, lihat kategori setiap komentar di bawah ini.</p>
+      <table class="table my-10">
+        <thead>
+          <tr>
+            <th>Komentar</th>
+            <th class="w-[20%]">Deteksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for result in results %}
+          <tr class="even:bg-gray-100">
+            <td class="py-2.5">{{ result[0] }}</td>
+            <td>{{ result[1] }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

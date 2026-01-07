@@ -1,0 +1,2282 @@
+{
+    "tweets": [
+        {
+            "type": "tweet",
+            "id": "1965687786494988638",
+            "url": "https://x.com/Sarubung/status/1965687786494988638",
+            "twitterUrl": "https://twitter.com/Sarubung/status/1965687786494988638",
+            "text": "@Beritasatu Silahkan aksi damai.\nJaga fasum.\nSekali anda ingkar, kami jadi musuhmu...",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 8,
+            "createdAt": "Wed Sep 10 08:04:23 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                85
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "Sarubung",
+                "url": "https://x.com/Sarubung",
+                "twitterUrl": "https://twitter.com/Sarubung",
+                "id": "231298095",
+                "name": "Society Observer",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1336164540627611649/7rW1j9yC_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/231298095/1409223925",
+                "description": "",
+                "location": "Indonesia",
+                "followers": 251,
+                "following": 79,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Tue Dec 28 04:00:21 +0000 2010",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 1900,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 181,
+                "statusesCount": 7964,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "Voice of the truth | Education care | Social & Cultures viewer | Political observer",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965683329199653150",
+            "url": "https://x.com/AjaMaulana68/status/1965683329199653150",
+            "twitterUrl": "https://twitter.com/AjaMaulana68/status/1965683329199653150",
+            "text": "@SulingBamb45214 @Beritasatu Tangkap semua pembnci jokowi krn itu pengikut komunis yaman..\nYaman komunis..\nGembong PKI Dn Aidit keturunan yaman.. https://t.co/J3RVKaFyCl",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 29,
+            "createdAt": "Wed Sep 10 07:46:40 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965021738682720372",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                29,
+                145
+            ],
+            "inReplyToUserId": "1670331567972159488",
+            "inReplyToUsername": "SulingBamb45214",
+            "author": {
+                "type": "user",
+                "userName": "AjaMaulana68",
+                "url": "https://x.com/AjaMaulana68",
+                "twitterUrl": "https://twitter.com/AjaMaulana68",
+                "id": "1604293761088901121",
+                "name": "Aja⁶⁸☘️",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1619186220462137345/Mx7MsHXx_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1604293761088901121/1682345817",
+                "description": "",
+                "location": "",
+                "followers": 62,
+                "following": 56,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Sun Dec 18 01:54:20 +0000 2022",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 4895,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 572,
+                "statusesCount": 6886,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "*Pemikiran dn pendapat orang awam apa ada ya sesuai yg di lihat dn di rasakan ya*",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {
+                "media": [
+                    {
+                        "display_url": "pic.twitter.com/J3RVKaFyCl",
+                        "expanded_url": "https://twitter.com/AjaMaulana68/status/1965683329199653150/photo/1",
+                        "ext_media_availability": {
+                            "status": "Available"
+                        },
+                        "features": {
+                            "large": {},
+                            "orig": {}
+                        },
+                        "id_str": "1965683325336780802",
+                        "indices": [
+                            146,
+                            169
+                        ],
+                        "media_key": "3_1965683325336780802",
+                        "media_results": {
+                            "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARtHgpHbm4ACCgACG0eCksHaQR4AAA==",
+                            "result": {
+                                "__typename": "ApiMedia",
+                                "id": "QXBpTWVkaWE6DAABCgABG0eCkdubgAIKAAIbR4KSwdpBHgAA",
+                                "media_key": "3_1965683325336780802"
+                            }
+                        },
+                        "media_url_https": "https://pbs.twimg.com/media/G0eCkdubgAIIpjF.jpg",
+                        "original_info": {
+                            "focus_rects": [
+                                {
+                                    "h": 605,
+                                    "w": 1080,
+                                    "x": 0,
+                                    "y": 574
+                                },
+                                {
+                                    "h": 1080,
+                                    "w": 1080,
+                                    "x": 0,
+                                    "y": 336
+                                },
+                                {
+                                    "h": 1231,
+                                    "w": 1080,
+                                    "x": 0,
+                                    "y": 261
+                                },
+                                {
+                                    "h": 1845,
+                                    "w": 923,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                {
+                                    "h": 1845,
+                                    "w": 1080,
+                                    "x": 0,
+                                    "y": 0
+                                }
+                            ],
+                            "height": 1845,
+                            "width": 1080
+                        },
+                        "sizes": {
+                            "large": {
+                                "h": 1845,
+                                "w": 1080
+                            }
+                        },
+                        "type": "photo",
+                        "url": "https://t.co/J3RVKaFyCl"
+                    },
+                    {
+                        "display_url": "pic.twitter.com/J3RVKaFyCl",
+                        "expanded_url": "https://twitter.com/AjaMaulana68/status/1965683329199653150/photo/1",
+                        "ext_media_availability": {
+                            "status": "Available"
+                        },
+                        "features": {
+                            "large": {
+                                "faces": [
+                                    {
+                                        "h": 121,
+                                        "w": 121,
+                                        "x": 289,
+                                        "y": 925
+                                    },
+                                    {
+                                        "h": 149,
+                                        "w": 149,
+                                        "x": 701,
+                                        "y": 919
+                                    }
+                                ]
+                            },
+                            "orig": {
+                                "faces": [
+                                    {
+                                        "h": 129,
+                                        "w": 129,
+                                        "x": 307,
+                                        "y": 982
+                                    },
+                                    {
+                                        "h": 159,
+                                        "w": 159,
+                                        "x": 745,
+                                        "y": 976
+                                    }
+                                ]
+                            }
+                        },
+                        "id_str": "1965683324816658432",
+                        "indices": [
+                            146,
+                            169
+                        ],
+                        "media_key": "3_1965683324816658432",
+                        "media_results": {
+                            "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARtHgpG8mxAACgACG0eCksHaQR4AAA==",
+                            "result": {
+                                "__typename": "ApiMedia",
+                                "id": "QXBpTWVkaWE6DAABCgABG0eCkbybEAAKAAIbR4KSwdpBHgAA",
+                                "media_key": "3_1965683324816658432"
+                            }
+                        },
+                        "media_url_https": "https://pbs.twimg.com/media/G0eCkbybEAABTVM.jpg",
+                        "original_info": {
+                            "focus_rects": [
+                                {
+                                    "h": 590,
+                                    "w": 1054,
+                                    "x": 0,
+                                    "y": 194
+                                },
+                                {
+                                    "h": 1054,
+                                    "w": 1054,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                {
+                                    "h": 1202,
+                                    "w": 1054,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                {
+                                    "h": 2108,
+                                    "w": 1054,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                {
+                                    "h": 2174,
+                                    "w": 1054,
+                                    "x": 0,
+                                    "y": 0
+                                }
+                            ],
+                            "height": 2174,
+                            "width": 1054
+                        },
+                        "sizes": {
+                            "large": {
+                                "h": 2048,
+                                "w": 993
+                            }
+                        },
+                        "type": "photo",
+                        "url": "https://t.co/J3RVKaFyCl"
+                    }
+                ]
+            },
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "1670331567972159488",
+                        "indices": [
+                            0,
+                            16
+                        ],
+                        "name": "Suling Bambu",
+                        "screen_name": "SulingBamb45214"
+                    },
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            17,
+                            28
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965681245524021686",
+            "url": "https://x.com/AjaMaulana68/status/1965681245524021686",
+            "twitterUrl": "https://twitter.com/AjaMaulana68/status/1965681245524021686",
+            "text": "@Beritasatu Saran sya besok demo jgn di jaga polisi biarkn sja krn ujung² ya kalo demo ya anarkis polisi yg di salahkn..",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 128,
+            "createdAt": "Wed Sep 10 07:38:24 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                120
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "AjaMaulana68",
+                "url": "https://x.com/AjaMaulana68",
+                "twitterUrl": "https://twitter.com/AjaMaulana68",
+                "id": "1604293761088901121",
+                "name": "Aja⁶⁸☘️",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1619186220462137345/Mx7MsHXx_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1604293761088901121/1682345817",
+                "description": "",
+                "location": "",
+                "followers": 62,
+                "following": 56,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Sun Dec 18 01:54:20 +0000 2022",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 4895,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 572,
+                "statusesCount": 6886,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "*Pemikiran dn pendapat orang awam apa ada ya sesuai yg di lihat dn di rasakan ya*",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965660933054972175",
+            "url": "https://x.com/AgustyanEfendi/status/1965660933054972175",
+            "twitterUrl": "https://twitter.com/AgustyanEfendi/status/1965660933054972175",
+            "text": "@Beritasatu Ternyata oh ternyata di pancing sama pki  biar ribut lagi biar ceos gitu wkwkwkwwk pki tetap pki klen sudah masuk lobang buaya",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 4,
+            "createdAt": "Wed Sep 10 06:17:41 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                138
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "AgustyanEfendi",
+                "url": "https://x.com/AgustyanEfendi",
+                "twitterUrl": "https://twitter.com/AgustyanEfendi",
+                "id": "1307315950467731457",
+                "name": "tambal ban",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1838852873612070913/XUi9rkN9_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1307315950467731457/1727251641",
+                "description": "",
+                "location": "Wara Utara, Indonesia",
+                "followers": 29,
+                "following": 244,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Sat Sep 19 13:50:04 +0000 2020",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 6386,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 4,
+                "statusesCount": 1395,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "laki laki",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965618662410473573",
+            "url": "https://x.com/MiteirukaWo/status/1965618662410473573",
+            "twitterUrl": "https://twitter.com/MiteirukaWo/status/1965618662410473573",
+            "text": "@Beritasatu Tagih! Bila perlu pake DC, aset anggota DPR jadiin jaminan!",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 14,
+            "createdAt": "Wed Sep 10 03:29:43 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                71
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "MiteirukaWo",
+                "url": "https://x.com/MiteirukaWo",
+                "twitterUrl": "https://twitter.com/MiteirukaWo",
+                "id": "1899105032743813121",
+                "name": "YuuhiWoMiteiruka",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1986353290444234752/7Y6kLGXC_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1899105032743813121/1758540000",
+                "description": "",
+                "location": "",
+                "followers": 3,
+                "following": 58,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Mon Mar 10 14:28:29 +0000 2025",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 5227,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 17,
+                "statusesCount": 456,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "#16 #Ama21ng",
+                    "entities": {
+                        "description": {
+                            "hashtags": [
+                                {
+                                    "indices": [
+                                        4,
+                                        12
+                                    ],
+                                    "text": "Ama21ng"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965483362354868304",
+            "url": "https://x.com/AvriaNova/status/1965483362354868304",
+            "twitterUrl": "https://twitter.com/AvriaNova/status/1965483362354868304",
+            "text": "@Beritasatu stay save y'all \nhttps://t.co/ZD7Js8fcr4",
+            "source": "Twitter for iPhone",
+            "retweetCount": 1,
+            "replyCount": 0,
+            "likeCount": 7,
+            "quoteCount": 0,
+            "viewCount": 787,
+            "createdAt": "Tue Sep 09 18:32:05 +0000 2025",
+            "lang": "en",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                52
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "AvriaNova",
+                "url": "https://x.com/AvriaNova",
+                "twitterUrl": "https://twitter.com/AvriaNova",
+                "id": "901605127311593472",
+                "name": "Avria Nova Marhæn",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/2006186444814180354/lyq7nZx1_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/901605127311593472/1758477715",
+                "description": "",
+                "location": "Padang Pariaman, Sumatera Bara",
+                "followers": 148,
+                "following": 62,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": false,
+                "createdAt": "Sun Aug 27 00:39:48 +0000 2017",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 1044,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 809,
+                "statusesCount": 1615,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "1960590959366037737"
+                ],
+                "profile_bio": {
+                    "description": "🌼𝓐𝓿𝓻𝓲𝓪 (𝓥𝓲𝓪 )🌼 • No FB • No Tiktok • No IG • No WA • urgent contact by DM, Message, or Call only 🫰",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {
+                "media": [
+                    {
+                        "additional_media_info": {
+                            "monetizable": false,
+                            "source_user": {
+                                "user_results": {
+                                    "rest_id": "1484825719524196356",
+                                    "result": {
+                                        "__typename": "User",
+                                        "action_counts": {
+                                            "favorites_count": 111386
+                                        },
+                                        "avatar": {
+                                            "image_url": "https://pbs.twimg.com/profile_images/1484830141633409031/yBJYTmA8_normal.jpg"
+                                        },
+                                        "banner": {
+                                            "image_url": "https://pbs.twimg.com/profile_banners/1484825719524196356/1642846250"
+                                        },
+                                        "core": {
+                                            "created_at": "Sat Jan 22 09:51:13 +0000 2022",
+                                            "name": "kang waqfi",
+                                            "screen_name": "kangwaqfi2"
+                                        },
+                                        "dm_permissions": {
+                                            "can_dm": false
+                                        },
+                                        "exclusive_tweet_following": false,
+                                        "identity_profile_labels_highlighted_label": {},
+                                        "location": {
+                                            "location": ""
+                                        },
+                                        "media_permissions": {
+                                            "can_media_tag": true
+                                        },
+                                        "notifications_settings": {},
+                                        "pinned_items": {
+                                            "tweet_ids_str": [
+                                                "1821489036923703547"
+                                            ]
+                                        },
+                                        "privacy": {},
+                                        "private_super_following": false,
+                                        "profile_bio": {
+                                            "description": "ربما فتح لك باب الطاعةوما فتح لك باب القبول، وربما قضى عليك بالذنب فكان سببافي الوصول.",
+                                            "entities": {
+                                                "description": {}
+                                            }
+                                        },
+                                        "profile_metadata": {
+                                            "profile_interstitial_type": "",
+                                            "profile_link_color": "1DA1F2"
+                                        },
+                                        "profile_translation": {
+                                            "translator_type_enum": "None"
+                                        },
+                                        "properties": {
+                                            "has_extended_profile": true
+                                        },
+                                        "relationship_counts": {
+                                            "followers": 18730,
+                                            "following": 11721
+                                        },
+                                        "relationship_perspectives": {},
+                                        "rest_id": "1484825719524196356",
+                                        "super_follow_eligible": false,
+                                        "super_followed_by": false,
+                                        "super_following": false,
+                                        "tweet_counts": {
+                                            "media_tweets": 16383,
+                                            "tweets": 43799
+                                        },
+                                        "website": {
+                                            "url": ""
+                                        },
+                                        "verification": {
+                                            "is_blue_verified": false
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "display_url": "pic.twitter.com/ZD7Js8fcr4",
+                        "expanded_url": "https://x.com/kangwaqfi2/status/1962741305907487065/video/1",
+                        "ext_media_availability": {
+                            "status": "Available"
+                        },
+                        "id_str": "1962741269068955648",
+                        "indices": [
+                            29,
+                            52
+                        ],
+                        "media_key": "7_1962741269068955648",
+                        "media_results": {
+                            "id": "QXBpTWVkaWFSZXN1bHRzOgwAAwoAARs9DskA2sAACgACG0bMtFkaMFAAAA==",
+                            "result": {
+                                "__typename": "ApiMedia",
+                                "id": "QXBpTWVkaWE6DAADCgABGz0OyQDawAAKAAIbRsy0WRowUAAA",
+                                "media_key": "7_1962741269068955648"
+                            }
+                        },
+                        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1962741269068955648/pu/img/djrpVuHkaXxxOHzO.jpg",
+                        "original_info": {
+                            "focus_rects": [],
+                            "height": 1280,
+                            "width": 720
+                        },
+                        "sizes": {
+                            "large": {
+                                "h": 1280,
+                                "w": 720
+                            }
+                        },
+                        "source_status_id_str": "1962741305907487065",
+                        "source_user_id_str": "1484825719524196356",
+                        "type": "video",
+                        "url": "https://t.co/ZD7Js8fcr4",
+                        "video_info": {
+                            "aspect_ratio": [
+                                9,
+                                16
+                            ],
+                            "duration_millis": 30233,
+                            "variants": [
+                                {
+                                    "content_type": "application/x-mpegURL",
+                                    "url": "https://video.twimg.com/ext_tw_video/1962741269068955648/pu/pl/XS7Ygmgsbg5NR99p.m3u8?tag=12"
+                                },
+                                {
+                                    "bitrate": 632000,
+                                    "content_type": "video/mp4",
+                                    "url": "https://video.twimg.com/ext_tw_video/1962741269068955648/pu/vid/avc1/320x568/YnWdsnvxbzz_N0Ki.mp4?tag=12"
+                                },
+                                {
+                                    "bitrate": 950000,
+                                    "content_type": "video/mp4",
+                                    "url": "https://video.twimg.com/ext_tw_video/1962741269068955648/pu/vid/avc1/480x852/wLwQ_1AybM-U-vxb.mp4?tag=12"
+                                },
+                                {
+                                    "bitrate": 2176000,
+                                    "content_type": "video/mp4",
+                                    "url": "https://video.twimg.com/ext_tw_video/1962741269068955648/pu/vid/avc1/720x1280/W6bTJDbtaOzeS4j9.mp4?tag=12"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965474451333788070",
+            "url": "https://x.com/abdulDwe/status/1965474451333788070",
+            "twitterUrl": "https://twitter.com/abdulDwe/status/1965474451333788070",
+            "text": "@Beritasatu Belum Bu guru yang mengajar di sekolah",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 3,
+            "createdAt": "Tue Sep 09 17:56:40 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                50
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "abdulDwe",
+                "url": "https://x.com/abdulDwe",
+                "twitterUrl": "https://twitter.com/abdulDwe",
+                "id": "1827452779289526272",
+                "name": "abdul",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1827452940606435329/SExmJdoJ_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1827452779289526272/1724533763",
+                "description": "",
+                "location": "",
+                "followers": 16,
+                "following": 39,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Sat Aug 24 21:07:56 +0000 2024",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 83,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 16,
+                "statusesCount": 319,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965437394288869452",
+            "url": "https://x.com/GtambahN/status/1965437394288869452",
+            "twitterUrl": "https://twitter.com/GtambahN/status/1965437394288869452",
+            "text": "@mashuri_ya @Beritasatu Pengawasan apa yg dilakukan DPR? \nBuktinya kebijakan ga ada yg mendukung rakyat😏",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 16,
+            "createdAt": "Tue Sep 09 15:29:25 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965437204857323692",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                24,
+                104
+            ],
+            "inReplyToUserId": "1420394328870985732",
+            "inReplyToUsername": "GtambahN",
+            "author": {
+                "type": "user",
+                "userName": "GtambahN",
+                "url": "https://x.com/GtambahN",
+                "twitterUrl": "https://twitter.com/GtambahN",
+                "id": "1420394328870985732",
+                "name": "Iknow",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+                "coverPicture": "",
+                "description": "",
+                "location": "",
+                "followers": 6,
+                "following": 43,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Wed Jul 28 14:43:12 +0000 2021",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 228,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 2,
+                "statusesCount": 309,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            12,
+                            23
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965437204857323692",
+            "url": "https://x.com/GtambahN/status/1965437204857323692",
+            "twitterUrl": "https://twitter.com/GtambahN/status/1965437204857323692",
+            "text": "@mashuri_ya @Beritasatu Harusnya tunjangan peningakatan fungsi konstitusional pengawasan, itu juga dihapus, kan di bawahnya sudah ada honorarium, fungsi2 tsb.",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 1,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 80,
+            "createdAt": "Tue Sep 09 15:28:40 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965224812298793206",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                24,
+                158
+            ],
+            "inReplyToUserId": "709023494818758658",
+            "inReplyToUsername": "indonext_step",
+            "author": {
+                "type": "user",
+                "userName": "GtambahN",
+                "url": "https://x.com/GtambahN",
+                "twitterUrl": "https://twitter.com/GtambahN",
+                "id": "1420394328870985732",
+                "name": "Iknow",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+                "coverPicture": "",
+                "description": "",
+                "location": "",
+                "followers": 6,
+                "following": 43,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Wed Jul 28 14:43:12 +0000 2021",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 228,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 2,
+                "statusesCount": 309,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            12,
+                            23
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965435247954403713",
+            "url": "https://x.com/coocoonaad/status/1965435247954403713",
+            "twitterUrl": "https://twitter.com/coocoonaad/status/1965435247954403713",
+            "text": "@mashuri_ya @Beritasatu Kapan jg mereka komunikasi dgn masyarakat? nyaris gapernah, lagian itu kegedean jumlahnya",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 1,
+            "quoteCount": 0,
+            "viewCount": 77,
+            "createdAt": "Tue Sep 09 15:20:53 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965224812298793206",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                24,
+                113
+            ],
+            "inReplyToUserId": "709023494818758658",
+            "inReplyToUsername": "indonext_step",
+            "author": {
+                "type": "user",
+                "userName": "coocoonaad",
+                "url": "https://x.com/coocoonaad",
+                "twitterUrl": "https://twitter.com/coocoonaad",
+                "id": "1935252820581826565",
+                "name": "Nadia | curhat online",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1962439684975640576/48VvIgQb_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1935252820581826565/1759890800",
+                "description": "",
+                "location": "",
+                "followers": 120,
+                "following": 147,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Wed Jun 18 08:26:55 +0000 2025",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 3981,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 68,
+                "statusesCount": 1969,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "2003119297372262557"
+                ],
+                "profile_bio": {
+                    "description": "hi welcome࣪ ִֶָ☾ for those of you who feel sad, down, or have other mental health issues i'm here i'll hear you (teman cerita kamu)",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            12,
+                            23
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965432365477757291",
+            "url": "https://x.com/3clover_luck/status/1965432365477757291",
+            "twitterUrl": "https://twitter.com/3clover_luck/status/1965432365477757291",
+            "text": "@Beritasatu alhamdulillah ya Allah, kirain udahan karena gak puas banget sama hasil akhirnya yg kemaren",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 77,
+            "createdAt": "Tue Sep 09 15:09:26 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                103
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "3clover_luck",
+                "url": "https://x.com/3clover_luck",
+                "twitterUrl": "https://twitter.com/3clover_luck",
+                "id": "3265780129",
+                "name": "don't expect too much",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1816031966472593408/oWWjLPmv_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/3265780129/1722145652",
+                "description": "",
+                "location": "",
+                "followers": 56,
+                "following": 123,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": false,
+                "createdAt": "Thu Jul 02 05:11:07 +0000 2015",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 77424,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 1063,
+                "statusesCount": 6838,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "1868284817982587152"
+                ],
+                "profile_bio": {
+                    "description": "Learning Life",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965430924558180783",
+            "url": "https://x.com/Nugroho_Scarven/status/1965430924558180783",
+            "twitterUrl": "https://twitter.com/Nugroho_Scarven/status/1965430924558180783",
+            "text": "@Beritasatu Bagian mereka yang diakan terpercaya.Suapkan ceritamu tak lagi dia bersama.",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 4,
+            "createdAt": "Tue Sep 09 15:03:43 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                87
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "Nugroho_Scarven",
+                "url": "https://x.com/Nugroho_Scarven",
+                "twitterUrl": "https://twitter.com/Nugroho_Scarven",
+                "id": "1956626417648832512",
+                "name": "Arif WaluyoNugroho",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1999874432865804288/7flPnSSQ_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1956626417648832512/1755960227",
+                "description": "",
+                "location": "Kota Yogyakarta, Yogyakarta",
+                "followers": 55,
+                "following": 145,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Sat Aug 16 07:59:17 +0000 2025",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 4140,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 86,
+                "statusesCount": 2214,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "Autonom",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965364083257188638",
+            "url": "https://x.com/darusrusma43601/status/1965364083257188638",
+            "twitterUrl": "https://twitter.com/darusrusma43601/status/1965364083257188638",
+            "text": "@Beritasatu siap",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 10,
+            "createdAt": "Tue Sep 09 10:38:06 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                16
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "darusrusma43601",
+                "url": "https://x.com/darusrusma43601",
+                "twitterUrl": "https://twitter.com/darusrusma43601",
+                "id": "1917992980025360387",
+                "name": "darus rusman",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1917994048641744899/gxamjIEx_normal.png",
+                "coverPicture": "",
+                "description": "",
+                "location": "",
+                "followers": 33,
+                "following": 23,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Thu May 01 17:26:30 +0000 2025",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 4380,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 2,
+                "statusesCount": 2780,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965347767712448943",
+            "url": "https://x.com/secretgyuvin_/status/1965347767712448943",
+            "twitterUrl": "https://twitter.com/secretgyuvin_/status/1965347767712448943",
+            "text": "@gamstxpedersen @Beritasatu km gasie yg buzzer uwuuuu😝😝😝😝",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 6,
+            "createdAt": "Tue Sep 09 09:33:16 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965235001794199954",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                28,
+                57
+            ],
+            "inReplyToUserId": "1320358328157892609",
+            "inReplyToUsername": "gamstxpedersen",
+            "author": {
+                "type": "user",
+                "userName": "secretgyuvin_",
+                "url": "https://x.com/secretgyuvin_",
+                "twitterUrl": "https://twitter.com/secretgyuvin_",
+                "id": "1806339204395503616",
+                "name": "aness",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/2000245262900670464/T0uHfBph_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1806339204395503616/1767364950",
+                "description": "",
+                "location": "",
+                "followers": 383,
+                "following": 297,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": true,
+                "createdAt": "Thu Jun 27 14:50:12 +0000 2024",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 8186,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 255,
+                "statusesCount": 2296,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "2006561984389751077"
+                ],
+                "profile_bio": {
+                    "description": "loving ricky and wonbin(zerosebriize)🌟🌹 lOve sYongNen 🐈\u200d⬛💗 homophobic dni (!!)",
+                    "entities": {
+                        "description": {},
+                        "url": {
+                            "urls": [
+                                {
+                                    "display_url": "alterspring.org/@aness",
+                                    "expanded_url": "http://alterspring.org/@aness",
+                                    "indices": [
+                                        0,
+                                        23
+                                    ],
+                                    "url": "https://t.co/4uKsw4nEqn"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "1320358328157892609",
+                        "indices": [
+                            0,
+                            15
+                        ],
+                        "name": "morten",
+                        "screen_name": "gamstxpedersen"
+                    },
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            16,
+                            27
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965293520937423284",
+            "url": "https://x.com/rizzis99/status/1965293520937423284",
+            "twitterUrl": "https://twitter.com/rizzis99/status/1965293520937423284",
+            "text": "@mashuri_ya @Beritasatu apaan banget cok 65jt kerjaannya cuman tidur pas sidang",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 89,
+            "createdAt": "Tue Sep 09 05:57:43 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1965224812298793206",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                24,
+                79
+            ],
+            "inReplyToUserId": "709023494818758658",
+            "inReplyToUsername": "indonext_step",
+            "author": {
+                "type": "user",
+                "userName": "rizzis99",
+                "url": "https://x.com/rizzis99",
+                "twitterUrl": "https://twitter.com/rizzis99",
+                "id": "1795740779316711424",
+                "name": "🪷",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1976617580661202944/ej-lOsJE_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1795740779316711424/1759489739",
+                "description": "",
+                "location": "",
+                "followers": 649,
+                "following": 848,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Wed May 29 08:56:19 +0000 2024",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 7938,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 147,
+                "statusesCount": 1656,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "1978410940497330209"
+                ],
+                "profile_bio": {
+                    "description": "Artist with some disease\n|art account\n#1 i wish i hated u fans\nhe/him\n🇲🇨",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            12,
+                            23
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965290365755490713",
+            "url": "https://x.com/MichelangeloPy/status/1965290365755490713",
+            "twitterUrl": "https://twitter.com/MichelangeloPy/status/1965290365755490713",
+            "text": "@Beritasatu Wajib !!\nLawan ketidakadilan",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 15,
+            "createdAt": "Tue Sep 09 05:45:11 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                40
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "MichelangeloPy",
+                "url": "https://x.com/MichelangeloPy",
+                "twitterUrl": "https://twitter.com/MichelangeloPy",
+                "id": "1563379774088572928",
+                "name": "Michelangelo Pytheas",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1563383862083784705/Iv5lVUPo_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1563379774088572928/1661574159",
+                "description": "",
+                "location": "",
+                "followers": 29,
+                "following": 41,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Sat Aug 27 04:16:25 +0000 2022",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 5939,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 1,
+                "statusesCount": 9119,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965280905402221005",
+            "url": "https://x.com/mie_karii/status/1965280905402221005",
+            "twitterUrl": "https://twitter.com/mie_karii/status/1965280905402221005",
+            "text": "@Beritasatu Nitip \"balikin diskon 50% tarif listrik\" ‼️",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 244,
+            "createdAt": "Tue Sep 09 05:07:35 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                55
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "mie_karii",
+                "url": "https://x.com/mie_karii",
+                "twitterUrl": "https://twitter.com/mie_karii",
+                "id": "1935895004524036099",
+                "name": "へレマン",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1935896909572358144/wTPOKvcZ_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1935895004524036099/1750388803",
+                "description": "",
+                "location": "",
+                "followers": 22,
+                "following": 28,
+                "status": "",
+                "canDm": true,
+                "canMediaTag": false,
+                "createdAt": "Fri Jun 20 02:59:04 +0000 2025",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 82,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 45,
+                "statusesCount": 939,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "うしなっても うしなっても いきて いくしか ない",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965271335258800271",
+            "url": "https://x.com/BLompoa_mks/status/1965271335258800271",
+            "twitterUrl": "https://twitter.com/BLompoa_mks/status/1965271335258800271",
+            "text": "@Beritasatu Awokwokwok .......... tuntutan 17 plus 8 cuma berakhir di tong sampah ...........\nDemo kecil ngak akan di anggap, anjing menggonggong kafilah berlalu",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 514,
+            "createdAt": "Tue Sep 09 04:29:33 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                161
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "BLompoa_mks",
+                "url": "https://x.com/BLompoa_mks",
+                "twitterUrl": "https://twitter.com/BLompoa_mks",
+                "id": "1724972545311645696",
+                "name": "Blompoa_mks",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1741788526818234368/5UMrqDFK_normal.jpg",
+                "coverPicture": "",
+                "description": "",
+                "location": "",
+                "followers": 14,
+                "following": 25,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Thu Nov 16 02:09:08 +0000 2023",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 4,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 273,
+                "statusesCount": 5429,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965266283911675959",
+            "url": "https://x.com/ahmadbejoinsani/status/1965266283911675959",
+            "twitterUrl": "https://twitter.com/ahmadbejoinsani/status/1965266283911675959",
+            "text": "@Beritasatu Nitip satu point, Cabut UU Pajak Bumi &amp; Bangunan karena kita ini sudah Merdeka, salah satu tujuan Merdeka ingin mempunyai tanah &amp; rumah sendiri bukan dipajaki setiap tahun mirip kelakuan Penjajah.",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 534,
+            "createdAt": "Tue Sep 09 04:09:29 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 1,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                216
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "ahmadbejoinsani",
+                "url": "https://x.com/ahmadbejoinsani",
+                "twitterUrl": "https://twitter.com/ahmadbejoinsani",
+                "id": "797677456966590464",
+                "name": "Ahmad NUsantara",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1469739217152446470/EZvslUMn_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/797677456966590464/1678730064",
+                "description": "",
+                "location": "",
+                "followers": 339,
+                "following": 507,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": false,
+                "createdAt": "Sun Nov 13 05:48:20 +0000 2016",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 85297,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 108,
+                "statusesCount": 4963,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [],
+                "profile_bio": {
+                    "description": "Jaga persatuan nkri, damailah negeriku, jayalah bangsaku",
+                    "entities": {
+                        "description": {}
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {},
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        },
+        {
+            "type": "tweet",
+            "id": "1965264546031137062",
+            "url": "https://x.com/hokijp6803/status/1965264546031137062",
+            "twitterUrl": "https://twitter.com/hokijp6803/status/1965264546031137062",
+            "text": "@Beritasatu titip 1 dong, buat petisi ganti MBG jadi BSG [BANGUN SEKOLAH GERATIS],  pake anggaran MBG yang katanya  1,2T PER HARI ituuuuuu!!! https://t.co/rhdOmmHFMx",
+            "source": "Twitter for iPhone",
+            "retweetCount": 0,
+            "replyCount": 0,
+            "likeCount": 0,
+            "quoteCount": 0,
+            "viewCount": 13,
+            "createdAt": "Tue Sep 09 04:02:35 +0000 2025",
+            "lang": "in",
+            "bookmarkCount": 0,
+            "isReply": true,
+            "inReplyToId": "1964962795520405987",
+            "conversationId": "1964962795520405987",
+            "displayTextRange": [
+                12,
+                141
+            ],
+            "inReplyToUserId": "154102750",
+            "inReplyToUsername": "Beritasatu",
+            "author": {
+                "type": "user",
+                "userName": "hokijp6803",
+                "url": "https://x.com/hokijp6803",
+                "twitterUrl": "https://twitter.com/hokijp6803",
+                "id": "1641085116595441666",
+                "name": "QueenGacor",
+                "isVerified": false,
+                "isBlueVerified": false,
+                "verifiedType": null,
+                "profilePicture": "https://pbs.twimg.com/profile_images/1811273709900169216/JlWrKwg4_normal.jpg",
+                "coverPicture": "https://pbs.twimg.com/profile_banners/1641085116595441666/1720676258",
+                "description": "",
+                "location": "jakarta",
+                "followers": 6,
+                "following": 34,
+                "status": "",
+                "canDm": false,
+                "canMediaTag": true,
+                "createdAt": "Wed Mar 29 14:29:48 +0000 2023",
+                "entities": {
+                    "description": {
+                        "urls": []
+                    },
+                    "url": {}
+                },
+                "fastFollowersCount": 0,
+                "favouritesCount": 60,
+                "hasCustomTimelines": true,
+                "isTranslator": false,
+                "mediaCount": 75,
+                "statusesCount": 347,
+                "withheldInCountries": [],
+                "affiliatesHighlightedLabel": {},
+                "possiblySensitive": false,
+                "pinnedTweetIds": [
+                    "1833091410620227921"
+                ],
+                "profile_bio": {
+                    "description": "INFO SITUS TERAMAN, DAN TERBAIK DI SELURUH INDO.\nTERDAPAT PILIHAN GAME SLOT, TOGEL, BOLA, LIVE GAME, DAN TEMBAK IKAN : https://t.co/N4BiHdS6QI",
+                    "entities": {
+                        "description": {
+                            "urls": [
+                                {
+                                    "display_url": "mez.ink/queengacor",
+                                    "expanded_url": "https://mez.ink/queengacor",
+                                    "indices": [
+                                        119,
+                                        142
+                                    ],
+                                    "url": "https://t.co/N4BiHdS6QI"
+                                }
+                            ]
+                        },
+                        "url": {
+                            "urls": [
+                                {
+                                    "display_url": "rnrslotsdy.com/?ref=queengacor",
+                                    "expanded_url": "https://rnrslotsdy.com/?ref=queengacor",
+                                    "indices": [
+                                        0,
+                                        23
+                                    ],
+                                    "url": "https://t.co/NFXSthL57a"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "isAutomated": false,
+                "automatedBy": null
+            },
+            "extendedEntities": {
+                "media": [
+                    {
+                        "allow_download_status": {
+                            "allow_download": true
+                        },
+                        "display_url": "pic.twitter.com/rhdOmmHFMx",
+                        "expanded_url": "https://twitter.com/hokijp6803/status/1965264546031137062/photo/1",
+                        "ext_media_availability": {
+                            "status": "Available"
+                        },
+                        "features": {
+                            "large": {},
+                            "orig": {}
+                        },
+                        "id_str": "1965264526204698625",
+                        "indices": [
+                            142,
+                            165
+                        ],
+                        "media_key": "3_1965264526204698625",
+                        "media_results": {
+                            "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARtGBayWG4ABCgACG0YFsTPa8SYAAA==",
+                            "result": {
+                                "__typename": "ApiMedia",
+                                "id": "QXBpTWVkaWE6DAABCgABG0YFrJYbgAEKAAIbRgWxM9rxJgAA",
+                                "media_key": "3_1965264526204698625"
+                            }
+                        },
+                        "media_url_https": "https://pbs.twimg.com/media/G0YFrJYbgAEmGoD.png",
+                        "original_info": {
+                            "focus_rects": [
+                                {
+                                    "h": 284,
+                                    "w": 507,
+                                    "x": 0,
+                                    "y": 270
+                                },
+                                {
+                                    "h": 507,
+                                    "w": 507,
+                                    "x": 0,
+                                    "y": 159
+                                },
+                                {
+                                    "h": 578,
+                                    "w": 507,
+                                    "x": 0,
+                                    "y": 123
+                                },
+                                {
+                                    "h": 719,
+                                    "w": 360,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                {
+                                    "h": 719,
+                                    "w": 507,
+                                    "x": 0,
+                                    "y": 0
+                                }
+                            ],
+                            "height": 719,
+                            "width": 507
+                        },
+                        "sizes": {
+                            "large": {
+                                "h": 719,
+                                "w": 507
+                            }
+                        },
+                        "type": "photo",
+                        "url": "https://t.co/rhdOmmHFMx"
+                    }
+                ]
+            },
+            "card": null,
+            "place": {},
+            "entities": {
+                "user_mentions": [
+                    {
+                        "id_str": "154102750",
+                        "indices": [
+                            0,
+                            11
+                        ],
+                        "name": "BeritaSatu",
+                        "screen_name": "Beritasatu"
+                    }
+                ]
+            },
+            "quoted_tweet": null,
+            "retweeted_tweet": null,
+            "isLimitedReply": false,
+            "article": null
+        }
+    ],
+    "has_next_page": true,
+    "next_cursor": "DAADDAABCgABG0eGoI1bkV4KAAIbRgWxM9rxJgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUb4GsvlsAnEAoABhvgay-Wv9jwAAA",
+    "status": "success",
+    "msg": "success"
+}
