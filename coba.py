@@ -20,3 +20,4 @@ for komen, label in zip(texts, prediction):
 
 print("Hasil")
 print(result)
+#asdad
